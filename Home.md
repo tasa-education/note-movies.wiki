@@ -1,5 +1,7 @@
 - プロジェクトボード
     - https://github.com/orgs/tasa-education/projects/1
+- デザイン(figma)
+    - https://figma.com/file/uZrbQOcgli3ADGfckUXlxE/mood-board?node-id=3%3A2
 - 初回議事録
     - https://docs.google.com/document/d/1UqYYM44aJdbj0ma2k8tbOmWh1RnSS3tBgfxSf_DbOs4/edit
 - 開発サーバ情報
