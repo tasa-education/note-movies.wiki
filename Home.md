@@ -13,7 +13,8 @@
 ---
 
 # do_action運営より
-
+- 全体スケジュール
+    - https://doaction.org/ja/about/schedule/
 - 制作ガイドライン
     - https://doaction.org/ja/participants-guide/guidline/
 - プライバシーポリシー雛形
