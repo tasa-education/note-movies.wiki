@@ -16,4 +16,6 @@
 
 - 制作ガイドライン
     - https://doaction.org/ja/participants-guide/guidline/
+- プライバシーポリシー雛形
+    - https://kiyaku.jp/hinagata/privacy.html
 
